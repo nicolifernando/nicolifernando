@@ -87,7 +87,4 @@ I'm passionate about cybersecurity, software development, networking and buildin
 </p>
 
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nicolifernando&theme=tokyonight&hide_border=true" height="170" />
-</p>
 
