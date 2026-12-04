@@ -72,14 +72,18 @@ I'm passionate about cybersecurity, software development, networking and buildin
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nicolifernando&show_icons=true&theme=transparent&hide_border=true&title_color=C98EA8&icon_color=C98EA8" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolifernando&layout=compact&theme=transparent&hide_border=true&title_color=C98EA8" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nicolifernando&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nicolifernando&theme=transparent&hide_border=true&ring=C98EA8&fire=C98EA8&currStreakLabel=C98EA8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolifernando&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nicolifernando&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
