@@ -17,6 +17,10 @@ I'm passionate about cybersecurity, software development, networking and buildin
 
 ## 🛠️ Technical Skills
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,js,react,nodejs,express,mysql,mongodb,git,github,vscode,linux" />
+</p>
+
 **Programming:** Python, Java, C, C++, C#, PHP, JavaScript
 
 **Web Development:** HTML5, CSS3, React.js, Node.js, Express.js, Bootstrap
