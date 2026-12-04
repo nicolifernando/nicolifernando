@@ -40,7 +40,7 @@ I'm passionate about cybersecurity, software development, networking and buildin
 - [Cybersecurity Defense Analyst Career Path](https://www.credly.com/badges/31ea6baa-7e0a-44bc-8186-154dcfe8e151/public_url) — Cisco Networking Academy
 
 
-**Achievement:** Earned digital badges with scores of 90%+.
+**Achievement:** Earned digital badges with scores of 90%+
 
 ---
 
