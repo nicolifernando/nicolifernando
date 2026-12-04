@@ -58,7 +58,7 @@ I'm passionate about cybersecurity, software development, networking and buildin
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/nicoli-fernando-88/
+- 💼 LinkedIn: www.linkedin.com/in/nicoli-fernando-88a81b416
 - 🌐 Portfolio: https://nicolifernando.github.io/myportfolioNicoli/
 - 🐙 GitHub: https://github.com/nicolifernando
 
