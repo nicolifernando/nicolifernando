@@ -33,11 +33,12 @@ I'm passionate about cybersecurity, software development, networking and buildin
 
 ---
 
-## 🎓 Certifications & Digital Badges
+## 🏅 Certifications & Digital Badges
 
-- Introduction to Cybersecurity — Cisco Networking Academy
-- Junior Cybersecurity Analyst Exam — Cisco Networking Academy
-- Cyber Defense Analyst Pathway — Cisco Networking Academy
+- [Introduction to Cybersecurity](https://www.credly.com/badges/aa511b78-d040-49ff-b792-ebde25b4b55b/public_url) — Cisco Networking Academy
+- [Junior Cybersecurity Analyst Career Path](https://www.credly.com/badges/3a06ae70-00ff-49bf-9e20-1c3b5b05f599/public_url) — Cisco Networking Academy
+- [Cybersecurity Defense Analyst Career Path](https://www.credly.com/badges/31ea6baa-7e0a-44bc-8186-154dcfe8e151/public_url) — Cisco Networking Academy
+
 
 **Achievement:** Earned digital badges with scores of 90%+.
 
